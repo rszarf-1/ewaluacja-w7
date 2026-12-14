@@ -1,0 +1,101 @@
+Od kiedy? · Oferent
+
+0:00 · Bartek — Lena, znalazłem nam robotę. Cztery punkty, wszystkie na miejscu. Tylko mamy drobny problem.
+
+0:07 · Lena — Jaki?
+
+0:08 · Bartek — Żeby im się przydał nasz raport, musielibyśmy go oddać dwa tygodnie przed terminem.
+
+0:14 · Narrator — Właśnie dołączasz do małej firmy ewaluacyjnej. Lena projektuje badania. Bartek pilnuje czasu i kosztów. Dzisiaj muszą zdecydować, czy rezerwować ludzi do nowego zlecenia.
+
+0:27 · Narrator — Miasto prowadzi program Domowa pomoc dla osób od sześćdziesiątego piątego roku życia. Fachowcy bezpłatnie usuwają drobne usterki. Mieszkańcy skarżą się na długie czekanie.
+
+0:39 · Bartek — Chcą ewaluacji ostatniego kwartału. Mamy doświadczenie, dwie podobne prace za nami. Raport za sześć tygodni. A tu, w załączniku, popatrz na grafik.
+
+0:49 · Lena — Zamykają go po czterech tygodniach. Kto decyduje o obsadzie?
+
+0:54 · Bartek — Kierowniczka programu. Ma pieniądze na jeden dodatkowy dyżur. W punkcie zgłoszeń albo w ekipie napraw.
+
+1:01 · Lena — Czyli chce usprawnić działający program. Kiedy dostanie raport, ludzie będą już wpisani do grafiku.
+
+1:09 · Narrator — Przypomnij sobie użytkownika ewaluacji z karty B. Jaką odpowiedź trzeba mu dostarczyć i kiedy jeszcze będzie mógł z niej skorzystać?
+
+1:21 · Bartek — Skrócić całe badanie do trzech tygodni?
+
+1:24 · Lena — Zostawmy sześć. Zapytajmy, czy w trzecim tygodniu możemy dać krótką notę. Gdzie tworzy się kolejka, co już wiemy i co trzeba jeszcze sprawdzić.
+
+1:34 · Bartek — To otwieram opis przedmiotu zamówienia. W skrócie, OPZ. Czytam. Ustalić czas od zgłoszenia do naprawy na podstawie rejestru ekipy.
+
+1:44 · Lena — Zajrzyj do zasad programu. Ile czasu miasto daje sobie na naprawę?
+
+1:49 · Bartek — Siedem dni kalendarzowych od przyjęcia zgłoszenia. Pytanie pierwsze. Czy pomoc dociera na czas?
+
+1:56 · Narrator — To początek wiersza w matrycy C. Kryterium oceny programu to terminowość. Dla każdej zakończonej naprawy potrzebujesz dwóch dat. Wskaż je, zanim Bartek otworzy plik.
+
+2:10 · Bartek — Numer sprawy. Data przekazania ekipie. Data naprawy. Status.
+
+2:16 · Lena — A kiedy mieszkaniec zgłosił usterkę?
+
+2:19 · Bartek — Właśnie przeczytałem ci wszystkie kolumny.
+
+2:22 · Lena — Jeżeli punkt przetrzymał kartę przez tydzień, w tym pliku nie ma po tym śladu.
+
+2:27 · Bartek — To może zapytamy, czy rejestr jest kompletny?
+
+2:30 · Narrator — Wyobraź sobie, że urząd odpowie tak. Wszystkie cztery kolumny są wypełnione. Czego nadal nie wiesz? Ułóż jedno pytanie, od którego zależy start firmy.
+
+2:45 · Lena — Czy w punktach zostają karty z datą pierwszego przyjęcia? Czy mają ten sam numer co zlecenie ekipy? I kiedy uzyskamy do nich dostęp?
+
+2:54 · Bartek — A jeśli powiedzą, że dostaniemy tylko rejestr i musimy podać dokładny czas dla każdej osoby?
+
+3:00 · Lena — Odpuścimy. Możemy wtedy policzyć, ile czasu minęło od przekazania sprawy ekipie do naprawy. Nie mogę podpisać, że wiem, jak długo czekał mieszkaniec.
+
+3:11 · Narrator — Dwa dni później. Miasto opublikowało wyjaśnienia dla wszystkich zainteresowanych i zmieniło dokumenty zamówienia.
+
+3:19 · Bartek — Mamy karty. Wgląd na miejscu we wszystkich czterech punktach już w pierwszym tygodniu. Numer sprawy jest wspólny. I dodali notę na trzeci tydzień.
+
+3:29 · Lena — Chwila. Przeczytaj jeszcze ten dopisek drobnym drukiem.
+
+3:33 · Bartek — W części kart może brakować daty przyjęcia. Miasto dopuszcza wynik dla spraw z datami. Trzeba opisać ograniczenia i osobno pokazać sprawy otwarte.
+
+3:43 · Lena — Zróbmy próbę na wymyślonych danych. Mamy dwadzieścia zakończonych napraw. Dla szesnastu znamy obie daty. W czterech brakuje pierwszej.
+
+3:54 · Bartek — Z tych szesnastu dwanaście wykonano na czas. Dwanaście z szesnastu. Siedemdziesiąt pięć procent.
+
+4:01 · Narrator — Co dokładnie możesz powiedzieć kierowniczce? Czy trzy czwarte wszystkich zakończonych napraw wykonano w terminie?
+
+4:11 · Lena — Trzy czwarte tych, które mogliśmy sprawdzić. A gdyby wszystkie cztery braki pochodziły z jednego punktu?
+
+4:19 · Bartek — To moglibyśmy wysłać dodatkową osobę gdzie indziej. Właśnie dlatego, że o tej kolejce wiemy najmniej.
+
+4:27 · Lena — Zapisz w notatkach. Oznaczamy brak. Wyłączamy sprawę z obliczenia czasu, którego nie znamy. Podajemy liczbę wyłączeń w każdym punkcie.
+
+4:37 · Bartek — A jak sprawdzimy, co powoduje opóźnienie?
+
+4:40 · Lena — Porównamy oba etapy tej samej sprawy. Porozmawiamy z punktami i ekipami. Jeśli czekają na część do okna, dodatkowy dyżur może nie pomóc.
+
+4:51 · Bartek — Dwie osoby po dwa dni w terenie. W pierwszym tygodniu sprawdzą próbkę kart w każdym punkcie. W drugim łączymy dane i prowadzimy rozmowy. W trzecim oddajemy notę.
+
+5:02 · Lena — Sprawdzamy karty na miejscu, bez kopiowania nazwisk. Jeśli braki skupiają się w jednym punkcie, od razu zgłaszamy to kierowniczce. Wstrzymujemy porównanie, dopóki nie sprawdzimy przyczyny.
+
+5:15 · Narrator — Masz dostęp do dwóch źródeł. Miasto dopuszcza ograniczony wynik. Zespół ma czas na sprawdzenie danych. Co jeszcze może zmienić twoją decyzję o starcie?
+
+5:28 · Bartek — Jeśli dostaniemy to zlecenie, nie weźmiemy wtedy badania szkół. Sprawdziłem koszty. Cztery wizyty i rozmowy mieszczą się w cenie. Rezerwować ludzi?
+
+5:38 · Lena — Rezerwuj. Składamy ofertę.
+
+5:41 · Bartek — Dwieście tysięcy brutto. Cztery wizyty. Połączymy kartę ze zleceniem po numerze sprawy. Została rubryka o brakującej dacie.
+
+5:51 · Lena — Wpisz też, że sposób odtwarzania dat uzgodnimy z miastem. Nie obiecuj, że każdy brak da się uzupełnić.
+
+5:58 · Bartek — Dobrze. Uzgodnimy z miastem. A te nasze szczegóły mam już zapisane.
+
+6:04 · Narrator — Zatrzymaj się na chwilę. Porównaj ustalenia zespołu z tym, co przeczyta komisja. Które zdanie przeniesiesz do oferty przed wysłaniem?
+
+6:17 · Bartek — Wysłane. Potwierdzenie przyszło.
+
+6:20 · Lena — Bartek, w którym pliku zostało to zdanie o wyłączeniach?
+
+6:25 · Narrator — Za chwilę zobaczysz tę samą ofertę oczami komisji. Zanim zmienisz rolę, wróć do własnego pytania z karty C.
+
+6:34 · Narrator — W karcie D wskaż, kto i kiedy udostępni potrzebne dane. O co zapytałaby firma? Zapisz, po czym sprawdzisz, czy rzetelnie pokazała luki.
